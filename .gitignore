@@ -1,0 +1,13 @@
+# Ignore o ambiente virtual
+venv/
+
+# Ignore caches e arquivos compilados
+__pycache__/
+*.pyc
+
+# Ignore configs locais
+.env
+
+# Ignore dependências temporárias de IDE
+.vscode/
+.idea/
