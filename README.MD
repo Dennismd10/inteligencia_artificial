@@ -115,5 +115,5 @@ Este projeto está sob a licença MIT – veja o arquivo [LICENSE](LICENSE) para
 
 ## 📬 Contato
 👤 **Dennis M. Dutra**  
-📧 [dennismid10@gmail.com](mailto:dennismd10@gmail.com)  
+📧 [dennismd10@gmail.com](mailto:dennismd10@gmail.com)  
 🔗 Projeto: [github.com/Dennismd10/inteligencia_artificial](https://github.com/Dennismd10/inteligencia_artificial)
