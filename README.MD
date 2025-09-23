@@ -1,11 +1,13 @@
 # 📌 UCL Palestra IA
 
-Breve descrição do projeto. Explique em poucas linhas o que ele faz e qual problema resolve.
+Repositório criado para a **Palestra sobre Inteligência Artificial (IA)**.  
+Aqui você encontrará **notebooks Jupyter**, **datasets** e **slides** usados como apoio didático para apresentar conceitos, histórico e aplicações modernas da IA e Redes Neurais.
 
 ---
 
 ## 📖 Índice
 - [Sobre](#sobre)
+- [Conteúdos da Palestra](#conteúdos-da-palestra)
 - [Tecnologias](#tecnologias)
 - [Instalação](#instalação)
 - [Uso](#uso)
@@ -17,73 +19,92 @@ Breve descrição do projeto. Explique em poucas linhas o que ele faz e qual pro
 ---
 
 ## 📌 Sobre
-Explique com mais detalhes:
-- Qual a motivação do projeto
-- Qual problema ele resolve
-- Status atual (em desenvolvimento, finalizado, etc.)
+Este projeto foi desenvolvido para fins **educacionais e de divulgação científica**, com o objetivo de:
+
+- Explicar conceitos fundamentais de **Inteligência Artificial (IA)**.  
+- Apresentar o **histórico da IA** e suas fases (dos primeiros modelos ao Deep Learning).  
+- Mostrar na prática, via **notebooks Jupyter**, como funcionam alguns modelos.  
+- Utilizar **datasets reais** e **slides ilustrativos** como material de apoio.  
+
+Status: 🚧 Em desenvolvimento contínuo.
+
+---
+
+## 📚 Conteúdos da Palestra
+- Introdução à Inteligência Artificial  
+- Histórias das Redes Neurais  
+- Perceptron, Backpropagation e Deep Learning  
+- Exemplos práticos com datasets (cinema e jogos)  
+- Visualizações e conceitos explicados com apoio de slides
+- Agentes Inteligentes  
 
 ---
 
 ## 🛠 Tecnologias
-Liste as principais tecnologias, bibliotecas e ferramentas usadas:
-- [x] Python
-- [x] Node.js
-- [x] Git/GitHub
-- [x] Outras dependências...
+As principais ferramentas utilizadas foram:
+
+- [x] **Python 3.11+**  
+- [x] **Jupyter Notebook**  
+- [x] **Pandas** – manipulação de dados 
+- [x] **Git/GitHub** – versionamento e colaboração  
 
 ---
 
 ## ⚙️ Instalação
-Passos para instalar o projeto localmente:
+Clone o repositório e crie um ambiente virtual para instalar as dependências:
 
 ```bash
 # Clone o repositório
-git clone https://github.com/usuario/ucl_palestra_ia.git
+git clone https://github.com/Dennismd10/inteligencia_artificial.git
 
 # Acesse a pasta
-cd ucl_palestra_ia
+cd inteligencia_artificial
+
+# Crie e ative a venv
+python -m venv venv
+source venv/bin/activate    # Linux/Mac
+venv\Scripts\activate       # Windows
 
 # Instale as dependências
-npm install
+pip install -r requirements.txt
 ```
 
 ---
 
 ## ▶️ Uso
-Exemplo de como rodar o projeto:
+Para executar os notebooks:
 
 ```bash
-npm start
+jupyter notebook
 ```
 
-Explique também:
-- Como acessar a aplicação
-- Exemplos de inputs e outputs
-- Prints de tela (se houver)
+Abra os arquivos `palestra1.ipynb` ou `palestra2.ipynb` e rode as células para explorar os exemplos.  
 
 ---
 
 ## 📂 Estrutura do Projeto
-Explique rapidamente os diretórios/arquivos principais:
-
 ```
 📦 ucl_palestra_ia
- ┣ 📂 src
- ┃ ┣ 📜 index.js
- ┃ ┗ 📜 ...
- ┣ 📜 README.md
- ┣ 📜 package.json
- ┗ 📜 ...
+ ┣ 📂 datasets         # Conjunto de dados (cinema, jogos etc.)
+ ┣ 📂 imagens          # Slides em PNG usados como apoio visual
+ ┣ 📂 venv             # Ambiente virtual (ignorado pelo Git)
+ ┣ 📜 palestra1.ipynb  # Notebook 1 - Introdução à IA
+ ┣ 📜 palestra2.ipynb  # Notebook 2 - Redes Neurais
+ ┣ 📜 requirements.txt # Dependências do projeto
+ ┣ 📜 .gitignore       # Arquivos/pastas ignorados pelo Git
+ ┣ 📜 README.md        # Este arquivo
 ```
 
 ---
 
 ## 🤝 Contribuição
-1. Faça um fork do projeto
-2. Crie uma branch para sua feature (`git checkout -b minha-feature`)
-3. Commit suas alterações (`git commit -m 'Adiciona nova feature'`)
-4. Faça um push para a branch (`git push origin minha-feature`)
-5. Abra um Pull Request
+Contribuições são bem-vindas!  
+
+1. Faça um fork do projeto  
+2. Crie uma branch para sua alteração (`git checkout -b minha-feature`)  
+3. Commit suas mudanças (`git commit -m 'feat: minha alteração'`)  
+4. Push para a branch (`git push origin minha-feature`)  
+5. Abra um Pull Request  
 
 ---
 
@@ -93,5 +114,6 @@ Este projeto está sob a licença MIT – veja o arquivo [LICENSE](LICENSE) para
 ---
 
 ## 📬 Contato
-Dennis M. Dutra – [dennismid10@gmail.com](mailto:dennismid10@gmail.com)  
-Link do Projeto: [https://github.com/usuario/ucl_palestra_ia](https://github.com/usuario/ucl_palestra_ia)
+👤 **Dennis M. Dutra**  
+📧 [dennismid10@gmail.com](mailto:dennismd10@gmail.com)  
+🔗 Projeto: [github.com/Dennismd10/inteligencia_artificial](https://github.com/Dennismd10/inteligencia_artificial)

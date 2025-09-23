@@ -1,13 +1,29 @@
-# Ignore o ambiente virtual
+# Ambiente virtual
 venv/
 
-# Ignore caches e arquivos compilados
+# Arquivos de cache do Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
-# Ignore configs locais
-.env
+# Logs
+*.log
 
-# Ignore dependências temporárias de IDE
+# Arquivos temporários
+*.tmp
+*.swp
+
+# Configurações de IDEs
 .vscode/
 .idea/
+
+# Arquivos do Jupyter
+.ipynb_checkpoints
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de ambiente
+.env
